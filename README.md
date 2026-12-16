@@ -2,13 +2,22 @@
 
 I’m Moe Loubani. I’m working with OpenAI’s ChatGPT and Codex agents to investigate finite problems in coding theory and discrete geometry. This repository collects proofs, verification logs and reproducible searches. Corrections, independent checks and references to earlier results are welcome in [Issues](https://github.com/moeloubani/math-research/issues).
 
+## Read the illustrated guides
+
+| PDF | What it covers |
+| --- | --- |
+| [Why 2,509 patterns cannot fit](A32-2508-Guide.pdf) · 3 pages | A switch diagram, a plain-language explanation and the full parity argument. |
+| [Can 646 patterns become 647?](Switch-Guide.pdf) · 2 pages | How the twelve-deletion search handles 262,144 starting codes at once. |
+| [No three in a line](Grid-Guide.pdf) · 3 pages | Layer diagrams for 42 and 47 points, plus the evidence for the other boxes. |
+
 ## Research index
 
 | Problem | Result | Evidence |
 | --- | --- | --- |
 | [Binary constant-weight codes](codes/a32/README.md) | A(32,12,15) ≤ 2,508 | Lean proof |
 | [Local search around 262,144 codes](hall12.md) | Reaching 647 words requires dropping at least 13 from any member of this family | Two exhaustive computations · [source and logs](hall12.zip) |
-| [No three in a line](geometry.md) | Exact maxima of 42 for 3 × 7 × 7 and 52 for 4 × 7 × 7, plus restricted results | [Lean proof of 42](Box3.lean) and [computational package](geometry.zip) |
+| [No three in a line](geometry.md) | 42 for 3 × 7 × 7 and 52 for 4 × 7 × 7, plus restricted results | [Lean proof of 42](Box3.lean) and [computational package](geometry.zip) |
+| [No three in a line on 3 × 8 × 8](geometry.md#three-layers-of-eight-by-eight) | Maximum 47, with 328 labelled optima in 27 symmetry classes | [Lean witness](Box47.lean) and [two searches](Grid-3x8x8.zip) |
 
 The twelve-deletion search concerns one family of starting codes. The universal upper bound below applies to all codes with these parameters.
 

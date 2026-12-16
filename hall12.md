@@ -1,6 +1,6 @@
 # A twelve-deletion search around 262,144 constant-weight codes
 
-[Download hall12.zip](hall12.zip) with source, evidence and reproduction instructions.
+[Read the illustrated PDF](Switch-Guide.pdf) · [Download hall12.zip](hall12.zip) with source, evidence and reproduction instructions.
 
 For binary codes of length 32, constant weight 15 and minimum Hamming distance at least 12, the search found **no code of size 647 or more retaining at least 634 words of any of the 262,144 starting codes**. Each starting code has size 646. Subject to the correctness of this computation, an improvement requires at least thirteen deletions from every member of this family. Larger changes and unrelated codes remain open.
 

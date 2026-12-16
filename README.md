@@ -2,6 +2,16 @@
 
 I’m Moe Loubani. I’m working with OpenAI’s ChatGPT and Codex agents to investigate finite problems in coding theory and discrete geometry. This repository collects proofs, verification logs and reproducible searches. Corrections, independent checks and references to earlier results are welcome in [Issues](https://github.com/moeloubani/math-research/issues).
 
+## Research index
+
+| Problem | Result | Evidence |
+| --- | --- | --- |
+| [Binary constant-weight codes](codes/a32/README.md) | A(32,12,15) ≤ 2,508 | Lean proof |
+| [Local search around 262,144 codes](hall12.md) | Reaching 647 words requires dropping at least 13 from any member of this family | Two exhaustive computations · [source and logs](hall12.zip) |
+| [No three in a line](geometry.md) | Exact maxima of 42 for 3 × 7 × 7 and 52 for 4 × 7 × 7, plus restricted results | [Lean proof of 42](Box3.lean) and [computational package](geometry.zip) |
+
+The twelve-deletion search concerns one family of starting codes. The universal upper bound below applies to all codes with these parameters.
+
 ## How many 32-bit words can we pack?
 
 Choose binary words with exactly 15 ones. Require every pair of different words to disagree in at least 12 positions. The largest possible number of words is denoted by $A(32,12,15)$.

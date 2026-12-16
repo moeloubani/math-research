@@ -1,0 +1,15 @@
+Passed 16 identities, 5020 pointwise checks and 33 parity sizes.
+Upper: 181952849604918712320 Lower: 181961321182511742900 Gap: 8471577593030580
+Odd sizes alone give a minimum gap of 14811311205164880
+16 overlap cases and 33 parity sizes checked. Minimum at s = 32.
+Lower bound 181,961,321,182,511,742,900
+Upper bound 181,952,849,604,918,712,320
+Contradiction gap 8,471,577,593,030,580
+Lean (version 4.37.0, arm64-apple-darwin24.6.0, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+A32.upper_bound_2508 (C : Finset (Finset (Fin 32))) (hw : ∀ x ∈ C, x.card = 15)
+  (hd : ∀ x ∈ C, ∀ y ∈ C, x ≠ y → 12 ≤ (x \ y).card + (y \ x).card) : C.card ≤ 2508
+'A32.upper_bound_2508' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckHamming.bound (C : Finset (Fin 32 → Fin 2)) (weight : ∀ x ∈ C, hammingNorm x = 15)
+  (sep : ∀ x ∈ C, ∀ y ∈ C, x ≠ y → 12 ≤ hammingDist x y) : C.card ≤ 2508
+'CheckHamming.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Both Lean replays finished successfully.
